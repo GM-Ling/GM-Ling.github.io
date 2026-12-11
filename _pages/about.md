@@ -39,7 +39,7 @@ G. Ling, R. Matsumoto, S. Tanaka, M. Asai, D. Wirasaet and J. Westerink, A depth
 **6.** **Development of a Stabilized Finite Element Solver for Three-Dimensional Free-Surface Flows:** 
 ![PFM simulation](/images/marin_serial_20mm_surface_3d.gif)
 
-**6.** **Development of a Three-Dimensional MPM Solver for Nonlinear Elastic Structural Analysis:** 
+**7.** **Development of a Three-Dimensional Solver for Nonlinear Elastic Structural Analysis:** 
 ![Solid simulation](/images/cantilever_benchmark.gif)
 
 <div style="font-size: 0.9em; color: #666; margin-top: 20px;">
