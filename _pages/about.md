@@ -37,7 +37,10 @@ Guoming Ling, Damrongsak Wirasaet, Joannes J. Westerink, Mitsuteru Asai, Global 
 G. Ling, R. Matsumoto, S. Tanaka, M. Asai, D. Wirasaet and J. Westerink, A depth-averaged discontinuous Galerkin morphodynamic model with orthogonal bubble function-based boundary treatment, Water Resources Research, 2026.  doi: [https://doi.org/10.1029/2026WR043808](https://doi.org/10.1029/2026WR043808)
 
 **6.** **Development of a Stabilized Finite Element Solver for Three-Dimensional Free-Surface Flows:** 
-![FSI simulation](/images/marin_serial_20mm_surface_3d.gif)
+![PFM simulation](/images/marin_serial_20mm_surface_3d.gif)
+
+**6.** **Development of a Three-Dimensional MPM Solver for Nonlinear Elastic Structural Analysis:** 
+![Solid simulation](/images/cantilever_benchmark.gif)
 
 <div style="font-size: 0.9em; color: #666; margin-top: 20px;">
   Page views:
